@@ -21,3 +21,7 @@
 
 외부 런타임 라이브러리 없음. 서버는 Supabase REST/Auth API를 사용합니다.
 참고: https://supabase.com/docs/guides/database/postgres/row-level-security , https://vercel.com/docs/functions/runtimes/node-js
+
+## 관리자 PWA
+관리자 페이지를 홈 화면에 추가할 수 있습니다. Android Chrome은 설치 버튼 또는 메뉴의 앱 설치, iPhone Safari는 공유 → 홈 화면에 추가를 사용합니다. 앱 실행 주소는 /admin.html입니다. 최초 온라인 방문 이후 오프라인에서는 로그인 화면 틀만 열 수 있고 신청자 조회·로그인·변경은 인터넷 연결이 필요합니다. 신청자 정보·API·인증 토큰은 Service Worker 캐시에 저장하지 않습니다. 재실행 시 관리자 로그인은 기존과 동일하게 필요합니다.
+

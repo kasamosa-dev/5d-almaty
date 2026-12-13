@@ -1,0 +1,18 @@
+{
+  "id": "/admin.html",
+  "name": "5D-Almaty 멤버십 신청 관리",
+  "short_name": "5D 관리자",
+  "description": "5차원 한국어 멤버십 신청자 확인 및 관리",
+  "lang": "ko",
+  "start_url": "/admin.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f0",
+  "theme_color": "#254b3c",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "/assets/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

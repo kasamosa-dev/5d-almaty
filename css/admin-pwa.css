@@ -1,0 +1,7 @@
+body{padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom));padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+.install-panel{border:1px solid #c8d9ca;background:#eaf2e9;border-radius:16px;padding:20px;margin-top:20px}
+.install-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.install-heading strong{font-size:16px}.install-panel p{margin:6px 0;font-size:14px}.install-panel details{margin-top:12px;font-size:14px;line-height:1.8}.install-panel summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.install-panel button{white-space:nowrap}
+#install-message:empty{display:none}.offline-notice{padding:16px;border:1px solid #d8bd85;border-radius:12px;background:#fff7e6;color:#624614}
+@media(max-width:600px){.install-heading{align-items:stretch;flex-direction:column;gap:12px}}
+@media(display-mode:standalone){#install-panel{display:none}}
