@@ -1,0 +1,1 @@
+{"name":"five-d-korean-membership","version":"1.0.0","private":true,"scripts":{"build":"node scripts/build.js","test":"node --test tests/*.test.js"},"engines":{"node":">=22"}}

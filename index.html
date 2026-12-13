@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#254b3c">
+  <title>5차원 한국어 멤버십 모집</title>
+  <style>
+    :root { color-scheme: light; font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; color: #172d25; background: #f3f5f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; padding: 48px 20px; display: grid; place-items: center; }
+    main { width: 100%; max-width: 620px; background: #fff; border: 1px solid #dee6dd; border-radius: 28px; padding: 48px; box-shadow: 0 18px 64px #173c2410; }
+    .accent { width: 40px; height: 5px; background: #42765e; border-radius: 8px; margin-bottom: 24px; }
+    h1 { font-size: clamp(27px, 5.4vw, 36px); line-height: 1.4; letter-spacing: -1.5px; margin: 0 0 36px; word-break: keep-all; }
+    h1 span { display: block; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .trap { display: none; }
+    form { display: grid; gap: 24px; }
+    .field { display: grid; gap: 10px; }
+    label, legend { font-size: 16px; font-weight: 700; }
+    .required { color: #53665b; font-size: 12px; font-weight: 400; margin-left: 6px; }
+    input:not([type=checkbox]) { font: inherit; font-size: 17px; width: 100%; min-height: 58px; border: 1px solid #b9c8bd; background: #fcfdfb; border-radius: 12px; padding: 15px 16px; color: #172d25; }
+    input::placeholder { color: #6f7b74; }
+    input:focus-visible, summary:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .privacy { border-top: 1px solid #e6ebe4; padding-top: 24px; }
+    .check { display: flex; gap: 11px; align-items: flex-start; line-height: 1.6; font-size: 15px; }
+    input[type=checkbox] { width: 21px; height: 21px; flex-shrink: 0; margin: 2px 0 0; accent-color: #254b3c; }
+    details { margin: 14px 0 0 32px; font-size: 13px; line-height: 1.8; color: #536359; }
+    summary { cursor: pointer; width: fit-content; text-decoration: underline; text-underline-offset: 3px; }
+    details p { margin-bottom: 0; }
+    button { width: 100%; min-height: 60px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; font-size: 18px; background: #254b3c; color: white; }
+    button { cursor: pointer; } button:hover { background: #193e2e; } button:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .whatsapp-link { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; margin-top: 14px; padding: 14px; border: 1px solid #254b3c; border-radius: 12px; background: #edf5ef; color: #254b3c; font-size: 17px; font-weight: 700; text-decoration: none; text-align: center; }
+    .whatsapp-link:hover { background: #dcecdf; }
+    .whatsapp-link:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .notice { margin: 12px 0 0; font-size: 13px; line-height: 1.7; color: #536359; text-align: center; word-break: keep-all; }
+    @media (max-width: 480px) { body { padding: 20px 14px; } main { padding: 30px 24px; border-radius: 22px; } h1 { margin-bottom: 30px; } }
+  </style>
+</head>
+<body>
+  <main aria-labelledby="page-title">
+    <div class="accent" aria-hidden="true"></div>
+    <h1 id="page-title"><span>5차원 한국어</span>멤버십 모집</h1>
+    <form aria-label="멤버십 신청" id="membership-form">
+      <div class="field">
+        <label for="name">이름<span class="required">필수</span></label>
+        <input id="name" type="text" autocomplete="name" placeholder="이름을 입력해 주세요" maxlength="80" required>
+      </div>
+      <div class="field">
+        <label for="phone">연락처<span class="required">필수</span></label>
+        <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="연락 가능한 전화번호" maxlength="30" required>
+      </div>
+      <div class="field">
+        <label for="email">이메일<span class="required">필수</span></label>
+        <input id="email" type="email" autocomplete="email" placeholder="example@email.com" maxlength="254" required>
+      </div>
+      <div class="trap" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="privacy">
+        <label class="check" for="consent"><input id="consent" type="checkbox" required aria-describedby="privacy-info"><span>개인정보 수집·이용에 동의합니다. (필수)</span></label>
+        <details id="privacy-info">
+          <summary>개인정보 수집·이용 안내</summary>
+          <p>수집 항목: 이름, 연락처, 이메일<br>수집 목적: 멤버십 신청 확인 및 참여 안내<br>수집 주체: <span id="privacy-operator">5D-Almaty</span><br>보유 기간: <span id="privacy-retention">미확정</span><br>동의를 거부할 수 있으며, 거부 시 신청이 제한됩니다.<br>신청 정보는 접수 시스템에 저장되며 담당 관리자만 확인할 수 있습니다. WhatsApp 문의 버튼은 별도로 연결되며 입력한 신청 정보를 포함하지 않습니다.</p>
+        </details>
+      </div>
+      <div>
+        <button type="submit" disabled aria-describedby="form-notice">멤버십 신청하기</button>
+        <a class="whatsapp-link" href="https://wa.me/77476792742" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp으로 문의하기 (새 창)">WhatsApp으로 문의하기</a>
+        <p class="notice" id="form-notice" role="status" aria-live="polite">신청 시스템을 확인하고 있습니다. 잠시 기다려 주세요.</p>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">신청하려면 JavaScript를 활성화해 주세요. WhatsApp 문의 버튼으로도 연락할 수 있습니다.</p></noscript>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+

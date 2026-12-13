@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>신청 관리 | 5차원 한국어 멤버십</title><link rel="stylesheet" href="css/admin.css"><script src="js/admin.js" defer></script></head>
+<body><main>
+  <header><div><p class="eyebrow">5차원 한국어 멤버십</p><h1>멤버십 신청 관리</h1></div><a href="/">신청 페이지</a></header>
+  <section id="login-panel" class="panel" aria-labelledby="login-title">
+    <h2 id="login-title">관리자 로그인</h2><p>관리자 권한이 부여된 계정으로 로그인해 주세요.</p>
+    <form id="login-form"><label for="admin-email">이메일</label><input id="admin-email" type="email" required autocomplete="username" maxlength="254"><label for="admin-password">비밀번호</label><input id="admin-password" type="password" required autocomplete="current-password" maxlength="256"><button type="submit">로그인</button></form>
+  </section>
+  <p id="admin-message" role="status" aria-live="polite"></p>
+  <section id="dashboard" class="panel" hidden aria-labelledby="list-title">
+    <div class="toolbar"><h2 id="list-title">신청 목록</h2><div><button id="reload" type="button">새로고침</button><button id="logout" type="button" class="secondary">로그아웃</button></div></div>
+    <p>상태를 선택하면 저장됩니다. 삭제한 신청 정보는 복구할 수 없습니다.</p>
+    <div class="table-wrap" role="region" aria-label="신청 목록 표" tabindex="0"><table><thead><tr><th scope="col">신청일</th><th scope="col">이름</th><th scope="col">연락처</th><th scope="col">이메일</th><th scope="col">처리 상태</th><th scope="col">관리</th></tr></thead><tbody id="applications"></tbody></table></div>
+    <div class="pagination"><button id="previous" type="button" class="secondary">이전</button><span id="page-number"></span><button id="next" type="button" class="secondary">다음</button></div>
+  </section>
+</main></body></html>
