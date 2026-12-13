@@ -5,11 +5,11 @@
 ## 배포
 
 - Vercel: Framework Other, Build Command `npm run build`, Output Directory `dist`, Node 22 이상.
-- `api/`는 Vercel Functions, `lib/`는 서버 전용 코드입니다. 정적 배포 파일에는 비밀 키가 포함되지 않습니다.
+- `api/`는 Vercel Functions, `lib/`는 서버 전용 코드입니다. 별도 비밀 키 없이 공개 키와 데이터베이스 접근 정책을 사용합니다.
 - Supabase 프로젝트에 `supabase/migrations/202612130001_membership.sql`을 적용합니다.
-- Vercel 환경 변수: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `OPERATOR_NAME`, `RETENTION_POLICY`.
-- 비밀 키는 Vercel의 Sensitive 환경 변수로만 설정하고 파일이나 저장소에 기록하지 않습니다.
-- 개인정보 운영자명·보유 기간과 DB 연결이 준비되지 않으면 접수를 차단합니다.
+- Vercel 환경 변수: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`.
+- 공개 신청은 제한된 `submit_membership` DB 함수로만 저장됩니다. 익명 사용자의 테이블 직접 조회·입력은 허용하지 않습니다. 개인정보 안내는 `membership_private.settings`에서 관리합니다.
+- 개인정보 운영자명·보유 기간과 DB 연결이 준비되지 않으면 접수를 차단합니다. 보유 기간 확정 후 `membership_private.settings.retention`을 갱신합니다. 안내 내용 변경 시 version도 올려 주세요.
 - Supabase Auth에 관리자 사용자를 생성하고, 신뢰할 수 있는 관리 도구에서 해당 사용자의 `app_metadata.role`을 `membership_admin`으로 설정합니다. 사용자 본인이 수정 가능한 user_metadata는 권한 판단에 사용하지 않습니다.
 - 관리자 계정 비밀번호는 사용자가 설정합니다. 로그인 토큰은 브라우저 메모리에만 보관하며 새로고침 시 재로그인합니다.
 
