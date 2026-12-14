@@ -9,5 +9,5 @@ function copy(source,target){
     for(const name of fs.readdirSync(source))copy(path.join(source,name),path.join(target,name));
   }else fs.writeFileSync(target,fs.readFileSync(source));
 }
-for (const name of ['index.html','admin.html','admin.webmanifest','admin-sw.js','assets','js','css']) copy(path.join(root,name),path.join(out,name));
+for (const name of ['index.html','ru.html','kk.html','admin.html','admin.webmanifest','admin-sw.js','assets','js','css']) copy(path.join(root,name),path.join(out,name));
 console.log('Static pages built in dist/');

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#254b3c">
+  <title>Набор участников программы «5D Корейский язык»</title>
+  <style>
+    :root { color-scheme: light; font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; color: #172d25; background: #f3f5f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; padding: 48px 20px; display: grid; place-items: center; }
+    main { width: 100%; max-width: 620px; background: #fff; border: 1px solid #dee6dd; border-radius: 28px; padding: 48px; box-shadow: 0 18px 64px #173c2410; }
+    .accent { width: 40px; height: 5px; background: #42765e; border-radius: 8px; margin-bottom: 24px; }
+    h1 { font-size: clamp(27px, 5.4vw, 36px); line-height: 1.4; letter-spacing: -1.5px; margin: 0 0 36px; word-break: keep-all; }
+    h1 span { display: block; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .trap { display: none; }
+    form { display: grid; gap: 24px; }
+    .field { display: grid; gap: 10px; }
+    label, legend { font-size: 16px; font-weight: 700; }
+    .required { color: #53665b; font-size: 12px; font-weight: 400; margin-left: 6px; }
+    input:not([type=checkbox]) { font: inherit; font-size: 17px; width: 100%; min-height: 58px; border: 1px solid #b9c8bd; background: #fcfdfb; border-radius: 12px; padding: 15px 16px; color: #172d25; }
+    input::placeholder { color: #6f7b74; }
+    input:focus-visible, summary:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .privacy { border-top: 1px solid #e6ebe4; padding-top: 24px; }
+    .check { display: flex; gap: 11px; align-items: flex-start; line-height: 1.6; font-size: 15px; }
+    input[type=checkbox] { width: 21px; height: 21px; flex-shrink: 0; margin: 2px 0 0; accent-color: #254b3c; }
+    details { margin: 14px 0 0 32px; font-size: 13px; line-height: 1.8; color: #536359; }
+    summary { cursor: pointer; width: fit-content; text-decoration: underline; text-underline-offset: 3px; }
+    details p { margin-bottom: 0; }
+    button { width: 100%; min-height: 60px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; font-size: 18px; background: #254b3c; color: white; }
+    button { cursor: pointer; } button:hover { background: #193e2e; } button:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .whatsapp-link { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; margin-top: 14px; padding: 14px; border: 1px solid #254b3c; border-radius: 12px; background: #edf5ef; color: #254b3c; font-size: 17px; font-weight: 700; text-decoration: none; text-align: center; }
+    .whatsapp-link:hover { background: #dcecdf; }
+    .whatsapp-link:focus-visible { outline: 3px solid #42765e; outline-offset: 3px; }
+    .notice { margin: 12px 0 0; font-size: 13px; line-height: 1.7; color: #536359; text-align: center; word-break: keep-all; }
+    @media (max-width: 480px) { body { padding: 20px 14px; } main { padding: 30px 24px; border-radius: 22px; } h1 { margin-bottom: 30px; } }
+  main,form,.field,.privacy,input{min-width:0}body{font-family:Arial,sans-serif}main{overflow-wrap:anywhere}h1{letter-spacing:-.04em;font-size:clamp(22px,5.6vw,36px);margin-bottom:26px}h1 span{font-size:16px;letter-spacing:0;color:#42765e;margin-bottom:4px}button,.whatsapp-link{height:auto;white-space:normal;text-align:center;padding:14px 8px}details p{font-size:14px;line-height:1.65}.required{display:inline-block} @media(max-width:480px){main{padding:26px 18px}form{gap:18px}.required{font-size:11px}button,.whatsapp-link{font-size:16px}}nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;margin-bottom:18px}nav a{padding:10px 8px;border-radius:9px;color:#254b3c;font:600 14px Arial,sans-serif;text-decoration:none}nav a:hover{background:#edf5ee}nav a[aria-current]{background:#254b3c;color:white}@media(max-width:360px){nav a{padding:10px 5px;font-size:13px}}</style>
+</head>
+<body>
+  <main aria-labelledby="page-title">
+    <nav aria-label="Выбор языка"><a lang="ko" hreflang="ko" href="/">한국어</a><a lang="ru" hreflang="ru" href="/ru.html" aria-current="page">Русский</a><a lang="kk" hreflang="kk" href="/kk.html">Қазақша</a></nav>
+    <h1 id="page-title"><span>Набор участников программы</span>«5D Корейский язык»</h1>
+    <form aria-label="Заявка на участие" id="membership-form">
+      <div class="field">
+        <label for="name">Имя<span class="required">Обязательно</span></label>
+        <input id="name" type="text" autocomplete="name" placeholder="Введите ваше имя" maxlength="80" required>
+      </div>
+      <div class="field">
+        <label for="phone">Номер телефона<span class="required">Обязательно</span></label>
+        <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 700 123 45 67" maxlength="30" required>
+      </div>
+      <div class="field">
+        <label for="email">Электронная почта<span class="required">Обязательно</span></label>
+        <input id="email" type="email" autocomplete="email" placeholder="example@email.com" maxlength="254" required>
+      </div>
+      <div class="trap" aria-hidden="true"><label for="website">Сайт</label><input id="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="privacy">
+        <label class="check" for="consent"><input id="consent" type="checkbox" required aria-describedby="privacy-info"><span>Я даю согласие на сбор и использование моих персональных данных. (Обязательно)</span></label>
+        <details id="privacy-info">
+          <summary>Как мы собираем и используем данные</summary>
+          <p><b>Какие данные мы собираем</b><br>Имя, номер телефона и адрес электронной почты.</p><p><b>Цель сбора данных</b><br>Подтвердить заявку и сообщить вам об условиях участия в программе.</p><p><b>Кто собирает данные</b><br><span id="privacy-operator">5D-Almaty</span></p><p><b>Срок хранения</b><br><span id="privacy-retention">5 лет после завершения обработки заявки</span>.</p><p>Вы вправе отказаться от согласия. В этом случае подать заявку через форму не получится.</p><p>Данные заявки сохраняются в системе регистрации. Доступ к ним есть только у ответственного администратора.</p><p>Кнопка WhatsApp открывает отдельный чат. Данные из формы в него не передаются.</p>
+        </details>
+      </div>
+      <div>
+        <button type="submit" disabled aria-describedby="form-notice">Подать заявку на участие</button>
+        <a class="whatsapp-link" href="https://wa.me/77476792742" target="_blank" rel="noopener noreferrer" aria-label="Связаться через WhatsApp (откроется в новом окне)">Связаться через WhatsApp</a>
+        <p class="notice" id="form-notice" role="status" aria-live="polite">Проверяем доступность регистрации. Подождите немного.</p>
+      </div>
+    </form>
+  </main>
+  <noscript><p class="notice">Чтобы подать заявку, включите JavaScript или свяжитесь с нами через WhatsApp.</p></noscript>
+  <script src="js/ru.js"></script>
+</body>
+</html>
+
+
+
+
